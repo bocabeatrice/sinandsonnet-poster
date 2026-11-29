@@ -35,7 +35,7 @@ P['3'] = ('ink', FEED, kicker('chapter one · first look', 'ink')
           + f'<div style="border:1.5px solid {GOLD};padding:80px 70px">'
           + head('Bound', 'ink', 118) + ital('&amp;', 'ink', 120) + head('bookmarked', 'ink', 96)
           + '</div><div style="margin-top:44px">'
-          + small('coming soon · slogan on the back', 'ink', 28) + '</div>', {})
+          + small('coming soon', 'ink', 28) + '</div>', {})
 
 # 4 - Thanksgiving
 P['4'] = ('ivory', FEED, kicker('happy thanksgiving', 'ivory') + head('Grateful for', 'ivory', 84)
@@ -47,9 +47,9 @@ P['5'] = ('ink', STORY, kicker('black friday', 'ink') + head('No sale.', 'ink', 
           + small('follow to be first', 'ink', 34), {'sym': 230})
 
 # 6 - vote carousel (4 slides)
-P['6a'] = ('bur', FEED, kicker('help us write chapter one', 'bur') + head('Vote', 'bur', 150)
-           + ital('for the slogans<br>that make the cut', 'bur', 84) + rule()
-           + small('swipe · then comment 1, 2 or 3', 'bur', 30), {})
+P['6a'] = ('bur', FEED, kicker('be honest', 'bur') + head('Which one', 'bur', 104)
+           + ital('would you wear<br>in public?', 'bur', 88) + rule()
+           + small('swipe · comment 1, 2 or 3', 'bur', 30), {})
 P['6b'] = ('ink', FEED, numeral('1', 'ink') + head("F*ck off,", 'ink', 100)
            + ital("I'm reading.", 'ink', 112), {})
 P['6c'] = ('ivory', FEED, numeral('2', 'ivory') + head('Wake up,', 'ivory', 96)

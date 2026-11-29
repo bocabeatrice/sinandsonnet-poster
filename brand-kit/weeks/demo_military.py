@@ -30,8 +30,7 @@ P['d5'] = ('ivory', FEED, kicker('nº 4', 'ivory') + head('Mariposa', 'ivory', 9
 
 # Payoff — the slogan is the punchline, and it is a Chapter One shirt.
 P['d6'] = ('bur', FEED, kicker('the whole genre in two words', 'bur')
-           + ital('Yes, Sir.', 'bur', 170) + rule()
-           + small('on the back. chapter one.', 'bur', 30), {})
+           + ital('Yes, Sir.', 'bur', 170) + rule(), {})
 
 if __name__ == '__main__':
     build(P, outdir=OUT)
