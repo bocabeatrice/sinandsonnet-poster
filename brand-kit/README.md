@@ -84,3 +84,13 @@ rather than quietly changing the look.
 - **Week 1 (Nov 23–29):** the 5-slide "House rules" carousel got ~925 TikTok
   views; single images got ~150–180. Carousels win by a wide margin — favour
   multi-slide posts, and put the hook on slide 1.
+- **Week 1, the deeper read (added Nov 29):** the format helped, but the
+  *hook* did the work. "HOUSE RULES" implies a list, so the brain has to
+  swipe; "Chapter one is coming" is an announcement and earned announcement
+  numbers. Week 1 also carried **zero book content and zero real search
+  phrases in on-screen text** — the OCR layer is the strongest indexing
+  surface a photo post has, and it went unused all week. Three of seven
+  posts were stories, which on Instagram reach existing followers only.
+  Week 2 is the test of all three fixes: a search phrase on every slide 1
+  and repeated as the caption's first line, five of ten posts built from
+  the live shelf, and stories cut to two of ten.
