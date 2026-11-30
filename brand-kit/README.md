@@ -101,3 +101,8 @@ rather than quietly changing the look.
   safe word · Morally inflexible. TikTok versions (1080x1920) are made by
   `weeks/week2_tiktok.py` and live in `tiktok/week2/`. Results go here on
   Dec 6.
+- **After approval, every week:** render the TikTok versions (copy
+  `weeks/week2_tiktok.py`), save them in `tiktok/week<n>/`, and republish
+  that week's page with the TikTok images in place of the feed images
+  (same file names). Instagram and Facebook post on their own, so the page's
+  Save buttons are only used for TikTok. Done this way for week 2 on Nov 29.
