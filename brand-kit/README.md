@@ -94,3 +94,10 @@ rather than quietly changing the look.
   Week 2 is the test of all three fixes: a search phrase on every slide 1
   and repeated as the caption's first line, five of ten posts built from
   the live shelf, and stories cut to two of ten.
+- **Week 2 (Nov 30 – Dec 6), approved and queued Nov 29:** ten posts, three
+  of them midday. Payoff slogans used, so later weeks don't repeat them:
+  Impulsive · Takes direction well · I make bad decisions · Don't handle
+  with care · Five stars, would ride again · Built for endurance · I have no
+  safe word · Morally inflexible. TikTok versions (1080x1920) are made by
+  `weeks/week2_tiktok.py` and live in `tiktok/week2/`. Results go here on
+  Dec 6.
