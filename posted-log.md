@@ -14,3 +14,5 @@
 | 2026-11-27 08:22 PM | w1-5 | story | facebook | story 2620437621758127 |
 | 2026-11-28 08:18 PM | w1-6 | feed | instagram | https://www.instagram.com/p/DgTolpMjQtV/ |
 | 2026-11-28 08:18 PM | w1-6 | feed | facebook | https://www.facebook.com/1469142469611452_122105877693557949 |
+| 2026-11-29 08:25 PM | w1-7 | story | instagram | story 18124744913287072 |
+| 2026-11-29 08:25 PM | w1-7 | story | facebook | story 1137035182530531 |

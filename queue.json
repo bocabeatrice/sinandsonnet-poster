@@ -140,7 +140,12 @@
         "media/w1-7.png"
       ],
       "caption": "",
-      "ai_generated": false
+      "ai_generated": false,
+      "results": {
+        "instagram": "story 18124744913287072",
+        "facebook": "story 1137035182530531"
+      },
+      "posted_at": "2026-11-29T20:25-05:00"
     },
     {
       "id": "w2-1",
