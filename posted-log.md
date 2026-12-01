@@ -18,3 +18,5 @@
 | 2026-11-29 08:25 PM | w1-7 | story | facebook | story 1137035182530531 |
 | 2026-11-30 07:00 PM | w2-1 | feed | instagram | https://www.instagram.com/p/DgYpOfLjXfG/ |
 | 2026-11-30 07:00 PM | w2-1 | feed | facebook | https://www.facebook.com/1469142469611452_122107741047557949 |
+| 2026-12-01 01:13 PM | w2-2 | feed | instagram | https://www.instagram.com/p/DgamTcfm8yG/ |
+| 2026-12-01 01:13 PM | w2-2 | feed | facebook | https://www.facebook.com/1469142469611452_122108420163557949 |
