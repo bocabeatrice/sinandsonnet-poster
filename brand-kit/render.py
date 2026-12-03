@@ -62,6 +62,26 @@ PAL = {
     'bur':   (BG2, IV, BLUSH, '#E9D6C8', 'burg'),
 }
 
+# ---------------------------------------------------------------- cover rotation
+# Sharon's rule (Dec 2): the FIRST slide of every post (what TikTok/Instagram show as the
+# cover) must rotate ink -> bur -> ivory across posts, continuing from the previous post
+# (including across weeks), so no two covers in a row match and the week splits evenly.
+COVER_ORDER = ['ink', 'bur', 'ivory']
+
+
+def cover_palettes(last_cover, n_posts):
+    """Cover palette for each of the next n_posts posts, continuing after last_cover."""
+    i = COVER_ORDER.index(last_cover)
+    return [COVER_ORDER[(i + 1 + k) % 3] for k in range(n_posts)]
+
+
+def slide_palettes(cover, n_slides):
+    """Palettes for one carousel: slide 1 = cover, the rest alternate the other two colors
+    (never the same color twice in a row)."""
+    others = [c for c in COVER_ORDER if c != cover]
+    return [cover] + [others[k % 2] for k in range(n_slides - 1)]
+
+
 # canvas sizes
 FEED = (1080, 1350)   # grid / carousel (4:5)
 STORY = (1080, 1920)  # story / reel (9:16)

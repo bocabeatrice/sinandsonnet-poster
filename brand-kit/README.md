@@ -30,6 +30,17 @@ P['2a'] = ('bur', FEED,
 
 - **palette** — `'ink'` (near-black), `'ivory'` (cream), `'bur'` (deep burgundy).
   Alternate them across a carousel; don't run two of the same back to back.
+- **★ Cover color rotation (Sharon's rule, Dec 2 2026).** Slide 1 of every post is
+  its cover on TikTok, so covers must NOT all be black (Mon-Wed of week 2 were).
+  Rotate the cover **ink → bur → ivory → ink…**, one step per post in posting
+  order (stories and single images count), continuing from the last cover of the
+  previous week. Rules: no two consecutive posts share a cover color (so two
+  posts on one day differ too); over a week each color gets used about equally
+  (~3-4 each). Use `cover_palettes(LAST_COVER, n_posts)` and `slide_palettes(cover, n_slides)`
+  from render.py, then build the slides' text with those palettes. Slides 2+ of a
+  carousel alternate the other two colors. Keep the "Last cover" line below
+  updated every week.
+  **Last cover used: ink (w2-10, Sun Dec 6). Week 3 Monday starts on bur.**
 - **size** — `FEED` (1080×1350, grid and carousels) or `STORY` (1080×1920,
   stories and reels).
 - **opts** — `{'sym': 170}` puts the ribbon-S mark at the top (170 for feed,
