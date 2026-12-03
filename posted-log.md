@@ -20,3 +20,7 @@
 | 2026-11-30 07:00 PM | w2-1 | feed | facebook | https://www.facebook.com/1469142469611452_122107741047557949 |
 | 2026-12-01 01:13 PM | w2-2 | feed | instagram | https://www.instagram.com/p/DgamTcfm8yG/ |
 | 2026-12-01 01:13 PM | w2-2 | feed | facebook | https://www.facebook.com/1469142469611452_122108420163557949 |
+| 2026-12-02 07:21 PM | w2-3 | story | instagram | story 18145546672716603 |
+| 2026-12-02 07:21 PM | w2-3 | story | facebook | story 1173362921718814 |
+| 2026-12-02 07:21 PM | w2-4 | feed | instagram | https://www.instagram.com/p/Dgd1Mz_m8yk/ |
+| 2026-12-02 07:21 PM | w2-4 | feed | facebook | https://www.facebook.com/1469142469611452_122109442911557949 |
