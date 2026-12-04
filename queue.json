@@ -282,7 +282,12 @@
         "media/w2-6.png"
       ],
       "caption": "",
-      "ai_generated": false
+      "ai_generated": false,
+      "results": {
+        "instagram": "story 18082752203479985",
+        "facebook": "story 2063404974350337"
+      },
+      "posted_at": "2026-12-03T20:02-05:00"
     },
     {
       "id": "w2-7",

@@ -26,3 +26,5 @@
 | 2026-12-02 07:21 PM | w2-4 | feed | facebook | https://www.facebook.com/1469142469611452_122109442911557949 |
 | 2026-12-03 01:13 PM | w2-5 | feed | instagram | https://www.instagram.com/p/Dgfv6YAlD8A/ |
 | 2026-12-03 01:13 PM | w2-5 | feed | facebook | https://www.facebook.com/1469142469611452_122109851955557949 |
+| 2026-12-03 08:02 PM | w2-6 | story | instagram | story 18082752203479985 |
+| 2026-12-03 08:02 PM | w2-6 | story | facebook | story 2063404974350337 |
