@@ -40,7 +40,7 @@ P['2a'] = ('bur', FEED,
   from render.py, then build the slides' text with those palettes. Slides 2+ of a
   carousel alternate the other two colors. Keep the "Last cover" line below
   updated every week.
-  **Last cover used: ink (w2-10, Sun Dec 6). Week 3 Monday starts on bur.**
+  **Last cover used: bur (w3-10, Sun Dec 13; week 3 planned, pending approval). Week 4 Monday starts on ivory.**
 - **size** — `FEED` (1080×1350, grid and carousels) or `STORY` (1080×1920,
   stories and reels).
 - **opts** — `{'sym': 170}` puts the ribbon-S mark at the top (170 for feed,
@@ -112,6 +112,15 @@ rather than quietly changing the look.
   safe word · Morally inflexible. TikTok versions (1080x1920) are made by
   `weeks/week2_tiktok.py` and live in `tiktok/week2/`. Results go here on
   Dec 6.
+- **Week 2 delivery note (Dec 6):** Saturday's midday post (w2-8, Fourth Wing list)
+  never posted: GitHub's scheduled midday run did not fire on Dec 5 (no run between
+  11:52 and 22:42 UTC). Every other week-2 post went out. Re-planned as w3-8 with a
+  new cover colour. GitHub cron can skip runs, so check the log each Sunday.
+- **Week 3 (Dec 7-13), built Dec 6, pending approval:** `weeks/week3.py`. Covers
+  bur/ivory/ink/bur/ivory/ink/bur/ivory/ink/bur. Payoff slogans planned: Edging my way
+  through the week · Don't stop. · Leave marks, not texts · Two is better than one ·
+  Not my first rodeo · Built for endurance (re-run) · No batteries required · Eyes down,
+  chin up. First narrator post and first audiobook-note post.
 - **After approval, every week:** render the TikTok versions (copy
   `weeks/week2_tiktok.py`), save them in `tiktok/week<n>/`, and republish
   that week's page with the TikTok images in place of the feed images
