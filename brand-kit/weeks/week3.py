@@ -41,8 +41,8 @@ def carousel(n, slides, syms=None):
 #     Payoff: Edging my way through the week.
 # ---------------------------------------------------------------------------
 carousel(1, [
-    lambda p: kicker('slow burn romance', p) + head('Four signs', p, 104)
-        + ital('it is personally<br>attacking you.', p, 78) + rule() + small('swipe', p, 28),
+    lambda p: kicker('slow burn romance', p) + head('POV', p, 120)
+        + ital('your slow burn is<br>personally attacking you.', p, 70) + rule() + small('swipe', p, 28),
     lambda p: kicker('nº 1', p) + ital('You have yelled at<br>a fictional man.<br>By name.', p, 80),
     lambda p: kicker('nº 2', p) + ital('They finally touch<br>hands. You need<br>to lie down.', p, 78),
     lambda p: kicker('nº 3', p) + ital('You are rationing<br>the last ten chapters.<br>On purpose.', p, 76),
@@ -58,8 +58,8 @@ carousel(1, [
 #     Payoff: Don't stop.
 # ---------------------------------------------------------------------------
 carousel(2, [
-    lambda p: kicker('best romance audiobook narrators', p) + head('Five voices', p, 100)
-        + ital('that ruined every<br>other audiobook.', p, 76) + rule() + small('swipe', p, 28),
+    lambda p: kicker('best romance audiobook narrators', p) + head('Voices that', p, 100)
+        + ital('ruined every other<br>audiobook for me.', p, 76) + rule() + small('swipe', p, 28),
     lambda p: kicker('nº 1', p) + head('Teddy<br>Hamilton', p, 90) + rule()
         + ital('I have listened to<br>a lot of his books.<br>He is spectacular.', p, 62),
     lambda p: kicker('nº 2', p) + head('Connor<br>Crais', p, 92) + rule()
@@ -83,8 +83,8 @@ P['3'] = (COVERS[2], STORY, kicker('dark romance trope', COVERS[2]) + head('Pick
 #     Payoff: Leave marks, not texts.
 # ---------------------------------------------------------------------------
 carousel(4, [
-    lambda p: kicker('possessive book boyfriends', p) + head('Four red flags', p, 72)
-        + ital('you would absolutely<br>marry.', p, 80) + rule() + small('swipe', p, 28),
+    lambda p: kicker('possessive book boyfriends', p) + head('Red flags', p, 100)
+        + ital('I would marry<br>immediately.', p, 82) + rule() + small('swipe', p, 28),
     lambda p: kicker('nº 1', p) + ital('He knows where<br>you are. He did not<br>ask. He is calm.', p, 78),
     lambda p: kicker('nº 2', p) + ital('He says "mine"<br>like it is a<br>complete sentence.', p, 80),
     lambda p: kicker('nº 3', p) + ital('He has opinions<br>about who sits<br>next to you.', p, 80),
@@ -100,8 +100,8 @@ carousel(4, [
 #     Payoff: Two is better than one.
 # ---------------------------------------------------------------------------
 carousel(5, [
-    lambda p: kicker('mm romance books', p) + head('Three', p, 120)
-        + ital('for everyone who<br>finished Heated Rivalry<br>and needs more.', p, 66) + rule() + small('swipe', p, 28),
+    lambda p: kicker('mm romance books', p) + head('Finished<br>Heated Rivalry?', p, 70)
+        + ital('read these next.', p, 82) + rule() + small('swipe', p, 28),
     lambda p: kicker('nº 1', p) + head('Kiss the<br>Villain', p, 88) + small('Rina Kent', p, 30) + rule()
         + ital('Six stars. The one<br>that got me first.', p, 64),
     lambda p: kicker('nº 2', p) + head('Him', p, 130) + small('Sarina Bowen &amp; Elle Kennedy', p, 26) + rule()
@@ -149,8 +149,8 @@ carousel(7, [
 #     Payoff: Built for endurance.
 # ---------------------------------------------------------------------------
 carousel(8, [
-    lambda p: kicker('what to read after fourth wing', p) + head('Four series', p, 104)
-        + ital('that earned my<br>rarest rating.', p, 78) + rule() + small('from 240+ books · swipe', p, 28),
+    lambda p: kicker('what to read after fourth wing', p) + head('My rarest<br>rating', p, 100)
+        + ital('went to these series.', p, 76) + rule() + small('from 240+ books · swipe', p, 28),
     lambda p: kicker('nº 1', p) + head('Crowns of<br>Nyaxia', p, 86) + small('Carissa Broadbent', p, 28) + rule()
         + ital('Six stars. The first<br>one I recommend<br>out loud.', p, 62),
     lambda p: kicker('nº 2', p) + head('The Plated<br>Prisoner', p, 84) + small('Raven Kennedy', p, 28) + rule()
@@ -184,8 +184,8 @@ carousel(9, [
 #      Payoff: Eyes down, chin up.
 # ---------------------------------------------------------------------------
 carousel(10, [
-    lambda p: kicker('dark military romance', p) + head('After K.M.<br>Moronova', p, 92)
-        + ital('four more that<br>got five stars.', p, 76) + rule() + small('swipe', p, 28),
+    lambda p: kicker('dark military romance', p) + head('Out of<br>Moronova?', p, 96)
+        + ital('the military books<br>I would hand you next.', p, 66) + rule() + small('swipe', p, 28),
     lambda p: kicker('nº 1', p) + head('Scarred<br>Executioners', p, 76) + small('Lexie Axelson', p, 28) + rule()
         + ital('Two books in, two five<br>stars. Waiting on three.', p, 60),
     lambda p: kicker('nº 2', p) + head('Under His<br>Command', p, 84) + small('Rhea Harp', p, 28) + rule()
