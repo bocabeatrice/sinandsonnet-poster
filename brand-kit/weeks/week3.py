@@ -54,22 +54,21 @@ carousel(1, [
 ])
 
 # ---------------------------------------------------------------------------
-# 2 - TUE DEC 8, MIDDAY, carousel (6). Audible Shelf. All named six-star narrators
-#     are r:6 live; Christian Gilliland is unrated (r:0) so he is a clearly
-#     separate "and one more" slide, in her own words. Performance, never the person.
+# 2 - TUE DEC 8, MIDDAY, carousel (5). Audible Shelf, condensed to three voices at
+#     Sharon's request: Connor Crais (r6), Sebastian York (r6), Samantha Brentmoor
+#     (r5, her note). About the performance, never the person.
+#     Tag @ms_brentmoor (same on TikTok and Instagram).
 #     Payoff: Don't stop.
 # ---------------------------------------------------------------------------
 carousel(2, [
     lambda p: kicker('best romance audiobook narrators', p) + head('Voices that', p, 100)
         + ital('ruined every other<br>audiobook for me.', p, 76) + rule() + small('swipe', p, 28),
-    lambda p: kicker('nº 1', p) + head('Teddy<br>Hamilton', p, 90) + rule()
-        + ital('I have listened to<br>a lot of his books.<br>He is spectacular.', p, 62),
-    lambda p: kicker('nº 2', p) + head('Connor<br>Crais', p, 92) + rule()
+    lambda p: kicker('nº 1', p) + head('Connor<br>Crais', p, 92) + rule()
         + ital('Wrote his own book<br>and narrated it himself.<br>Amazing both ways.', p, 60),
-    lambda p: kicker('nº 3 · 4 · 5', p) + head('Sean Masters<br>Sebastian York<br>Aiden Snow', p, 58) + rule()
-        + ital('Six stars each.<br>No notes. Just ruined.', p, 66),
-    lambda p: kicker('and one more', p) + head('Christian<br>Gilliland', p, 80) + rule()
-        + ital('A deep voice that commands,<br>and still feels like<br>a warm blanket.', p, 56),
+    lambda p: kicker('nº 2', p) + head('Sebastian<br>York', p, 88) + rule()
+        + ital('Six stars.<br>No notes. Just ruined.', p, 66),
+    lambda p: kicker('nº 3', p) + head('Samantha<br>Brentmoor', p, 80) + rule()
+        + ital('A beautiful voice.<br>Every emotion lands,<br>and so easy on the ears.', p, 58),
     lambda p: kicker('what I say to every one of them', p) + ital("Don't stop.", p, 140) + rule(),
 ])
 
