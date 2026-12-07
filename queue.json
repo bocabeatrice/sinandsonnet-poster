@@ -384,6 +384,191 @@
         "facebook": "https://www.facebook.com/1469142469611452_122111555205557949"
       },
       "posted_at": "2026-12-06T19:10-05:00"
+    },
+    {
+      "id": "w3-1",
+      "kind": "feed",
+      "post_on": "2026-12-07",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-1a.png",
+        "media/w3-1b.png",
+        "media/w3-1c.png",
+        "media/w3-1d.png",
+        "media/w3-1e.png"
+      ],
+      "caption": "dark romance tropes, translated for the people who judge us.\n\nmorally grey, why choose, slow burn. we know exactly what we are doing.\n\nwhat term would you add? wrong answers only 👇\n\n#darkromance #booktok #spicyreads #darkromancereaders #wellreadbarelybehaved",
+      "ai_generated": false
+    },
+    {
+      "id": "w3-2",
+      "kind": "feed",
+      "post_on": "2026-12-08",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-2a.png",
+        "media/w3-2b.png",
+        "media/w3-2c.png",
+        "media/w3-2d.png",
+        "media/w3-2e.png"
+      ],
+      "caption": "best romance audiobook narrators — the voices that ruined every other audiobook for me.\n\ntwo men, one woman, and i would listen to any of them read a grocery list.\n\nwho is your favorite narrator? 👇\n\n@ms_brentmoor\n\n#booktok #romancereader #darkromance #bookwormlife #readerproblems",
+      "ai_generated": false,
+      "slot": "midday"
+    },
+    {
+      "id": "w3-3",
+      "kind": "story",
+      "post_on": "2026-12-08",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-3.png"
+      ],
+      "caption": "",
+      "ai_generated": false
+    },
+    {
+      "id": "w3-4",
+      "kind": "feed",
+      "post_on": "2026-12-09",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-4a.png",
+        "media/w3-4b.png",
+        "media/w3-4c.png",
+        "media/w3-4d.png",
+        "media/w3-4e.png",
+        "media/w3-4f.png",
+        "media/w3-4g.png"
+      ],
+      "caption": "possessive book boyfriends, the red flags i would let ruin me.\n\nhe does not text \"thinking of you.\" he turns up.\n\nname the red flag you would still marry 👇\n\n#bookboyfriend #darkromance #smuttok #booktok #spicybooktok",
+      "ai_generated": false
+    },
+    {
+      "id": "w3-5",
+      "kind": "feed",
+      "post_on": "2026-12-10",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-5a.png",
+        "media/w3-5b.png",
+        "media/w3-5c.png",
+        "media/w3-5d.png"
+      ],
+      "caption": "mm romance books: finished heated rivalry? tell me the mm book that got you first.\n\ni mostly read dark romance. these two got me, both six stars.\n\nyour turn, which one got you? 👇\n\n@author_rina\n\n#booktok #bookboyfriend #romancereader #tbrpile #kindleunlimited",
+      "ai_generated": false,
+      "slot": "midday"
+    },
+    {
+      "id": "w3-6",
+      "kind": "story",
+      "post_on": "2026-12-10",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-6.png"
+      ],
+      "caption": "",
+      "ai_generated": false
+    },
+    {
+      "id": "w3-7",
+      "kind": "feed",
+      "post_on": "2026-12-11",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-7a.png",
+        "media/w3-7b.png",
+        "media/w3-7c.png",
+        "media/w3-7d.png",
+        "media/w3-7e.png"
+      ],
+      "caption": "western romance audiobook: bourbon and lies by victoria wilder.\n\nlaney and grant. witness protection, a kentucky ranch, and a man who is wicked and dirty with her. five stars.\n\nwho is the cowboy that ruined you? 👇\n\n@ms_brentmoor\n\n#booktok #romancereader #kindleunlimited #bookwormlife #spicyreads",
+      "ai_generated": false
+    },
+    {
+      "id": "w3-8",
+      "kind": "feed",
+      "post_on": "2026-12-12",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-8a.png",
+        "media/w3-8b.png",
+        "media/w3-8c.png",
+        "media/w3-8d.png",
+        "media/w3-8e.png"
+      ],
+      "caption": "fantasy romance to read after fourth wing: my rarest rating went to these three series.\n\nall three are fantasy romance. all three got six stars. i have read 240+ books and only forty have ever got six.\n\nwhat fantasy romance should i read next? 👇\n\n#romantasy #booktok #tbrpile #kindleunlimited #bookwormlife",
+      "ai_generated": false,
+      "slot": "midday"
+    },
+    {
+      "id": "w3-9",
+      "kind": "feed",
+      "post_on": "2026-12-12",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-9a.png",
+        "media/w3-9b.png",
+        "media/w3-9c.png",
+        "media/w3-9d.png"
+      ],
+      "caption": "dark romance, wrong answers only: what does \"touch her and die\" actually mean?\n\nwe will go first. he will commit a felony over a text message.\n\nyour wrong answer goes in the comments 👇\n\n#darkromance #spicybooktok #smuttok #booktok #darkromancereaders",
+      "ai_generated": false
+    },
+    {
+      "id": "w3-10",
+      "kind": "feed",
+      "post_on": "2026-12-13",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/w3-10a.png",
+        "media/w3-10b.png",
+        "media/w3-10c.png",
+        "media/w3-10d.png",
+        "media/w3-10e.png"
+      ],
+      "caption": "dark military romance: out of moronova? tell me what to read next.\n\nhere are three of mine, all five stars. my military shelf is a section now.\n\nwhat dark military romance should i read next? 👇\n\n@lexieaxelson\n\n#darkmilitaryromance #darkromance #booktok #darkromancebooks #tbrpile",
+      "ai_generated": false
     }
   ]
 }
