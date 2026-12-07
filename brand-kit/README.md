@@ -30,6 +30,15 @@ P['2a'] = ('bur', FEED,
 
 - **palette** — `'ink'` (near-black), `'ivory'` (cream), `'bur'` (deep burgundy).
   Alternate them across a carousel; don't run two of the same back to back.
+- **★ Content balance (Sharon's rule, Dec 6 2026, standing).** About 7 of 10 posts are
+  tropes, genre terms, funny or slightly vulgar comments and open questions (Dark
+  Romance Dictionary, wrong answers only, red flags, this-or-that). About 3 are book
+  posts, featuring only 1-3 titles each, so her shelf lasts. Question-led book posts
+  ("tell me yours, here are mine") count as interactive. Every caption ends on a
+  specific, easy-to-answer question. Name favourite CHARACTERS only from her own
+  words (never from Claude's memory of a book).
+- **★ Vary slide counts (Sharon's rule, Dec 6 2026, standing).** Not every carousel
+  at 6. Mix 4, 5, 6 and 7 across the week; no padding, no cutting the payoff.
 - **★ Vary the hooks (Sharon's rule, Dec 6 2026, standing).** Week 2 and the first
   Week 3 draft opened almost every post with a number ("Four signs", "Four books",
   "Four of them"). Never use a "Four/Five/Three ___" first slide more than once a
@@ -127,8 +136,8 @@ rather than quietly changing the look.
 - **Week 3 (Dec 7-13), built Dec 6, pending approval:** `weeks/week3.py`. Covers
   bur/ivory/ink/bur/ivory/ink/bur/ivory/ink/bur. Payoff slogans planned: Edging my way
   through the week · Don't stop. · Leave marks, not texts · Two is better than one ·
-  Not my first rodeo · Built for endurance (re-run) · No batteries required · Eyes down,
-  chin up. First narrator post and first audiobook-note post.
+  Not my first rodeo · Built for endurance (re-run) · Ride or die. Mostly ride. · Eyes
+  down, chin up. First narrator post and first audiobook-note post.
 - **After approval, every week:** render the TikTok versions (copy
   `weeks/week2_tiktok.py`), save them in `tiktok/week<n>/`, and republish
   that week's page with the TikTok images in place of the feed images

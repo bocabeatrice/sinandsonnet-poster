@@ -37,24 +37,26 @@ def carousel(n, slides, syms=None):
 
 
 # ---------------------------------------------------------------------------
-# 1 - MON DEC 7, evening, carousel. Non-book. "slow burn romance".
+# 1 - MON DEC 7, evening, carousel (5). Non-book. DARK ROMANCE DICTIONARY, vol. 1:
+#     genre terms with funny definitions. Terms are search phrases; never runs out.
 #     Payoff: Edging my way through the week.
 # ---------------------------------------------------------------------------
 carousel(1, [
-    lambda p: kicker('slow burn romance', p) + head('POV', p, 120)
-        + ital('your slow burn is<br>personally attacking you.', p, 70) + rule() + small('swipe', p, 28),
-    lambda p: kicker('nº 1', p) + ital('You have yelled at<br>a fictional man.<br>By name.', p, 80),
-    lambda p: kicker('nº 2', p) + ital('They finally touch<br>hands. You need<br>to lie down.', p, 78),
-    lambda p: kicker('nº 3', p) + ital('You are rationing<br>the last ten chapters.<br>On purpose.', p, 76),
-    lambda p: kicker('nº 4', p) + ital('You told your friends<br>it is "a lot of looking."<br>It is everything.', p, 72),
-    lambda p: kicker('for the slow burn survivors', p) + ital('Edging my way<br>through the week.', p, 100) + rule(),
+    lambda p: kicker('dark romance tropes, explained', p) + head('Translated', p, 104)
+        + ital('for the people<br>who judge us.', p, 82) + rule() + small('swipe', p, 28),
+    lambda p: kicker('term nº 1', p) + head('Morally grey', p, 84) + rule()
+        + ital('He is the villain.<br>We have decided<br>that is fine.', p, 72),
+    lambda p: kicker('term nº 2', p) + head('Why choose', p, 90) + rule()
+        + ital('One man was<br>never going to<br>be enough.', p, 72),
+    lambda p: kicker('term nº 3', p) + head('Slow burn', p, 96) + rule()
+        + ital('Four hundred pages<br>of eye contact.<br>Worth every one.', p, 70),
+    lambda p: kicker('currently reading a slow burn', p) + ital('Edging my way<br>through the week.', p, 100) + rule(),
 ])
 
 # ---------------------------------------------------------------------------
-# 2 - TUE DEC 8, MIDDAY, carousel. Audible Shelf. "best romance audiobook
-#     narrators". All four named six-star narrators are r:6 live; Christian
-#     Gilliland is unrated (r:0) so he is a clearly separate "also" slide, in her
-#     own words. About the performance, never the person.
+# 2 - TUE DEC 8, MIDDAY, carousel (6). Audible Shelf. All named six-star narrators
+#     are r:6 live; Christian Gilliland is unrated (r:0) so he is a clearly
+#     separate "and one more" slide, in her own words. Performance, never the person.
 #     Payoff: Don't stop.
 # ---------------------------------------------------------------------------
 carousel(2, [
@@ -79,38 +81,37 @@ P['3'] = (COVERS[2], STORY, kicker('dark romance trope', COVERS[2]) + head('Pick
           + small('reply 1 or 2.<br>there is a wrong answer.', COVERS[2], 32), {'sym': 230})
 
 # ---------------------------------------------------------------------------
-# 4 - WED DEC 9, evening, carousel. Non-book. "possessive book boyfriends".
+# 4 - WED DEC 9, evening, carousel (7). DARKER + more vulgar (Sharon, Dec 6).
+#     Kept her favourites: "opinions about who sits next to you", "turns up", and the
+#     slogan. New: good girl / bites / what you are not.
 #     Payoff: Leave marks, not texts.
 # ---------------------------------------------------------------------------
 carousel(4, [
     lambda p: kicker('possessive book boyfriends', p) + head('Red flags', p, 100)
-        + ital('I would marry<br>immediately.', p, 82) + rule() + small('swipe', p, 28),
-    lambda p: kicker('nº 1', p) + ital('He knows where<br>you are. He did not<br>ask. He is calm.', p, 78),
-    lambda p: kicker('nº 2', p) + ital('He says "mine"<br>like it is a<br>complete sentence.', p, 80),
-    lambda p: kicker('nº 3', p) + ital('He has opinions<br>about who sits<br>next to you.', p, 80),
-    lambda p: kicker('nº 4', p) + ital('He does not text<br>"thinking of you."<br>He turns up.', p, 80),
+        + ital('I would let<br>ruin me.', p, 82) + rule() + small('swipe', p, 28),
+    lambda p: kicker('nº 1', p) + ital('He calls you<br>"good girl" like<br>it is a threat.<br>You thank him.', p, 70),
+    lambda p: kicker('nº 2', p) + ital('He bites you<br>where everyone<br>can see it.<br>On purpose.', p, 72),
+    lambda p: kicker('nº 3', p) + ital('He knows what<br>you are wearing.<br>Mostly, what<br>you are not.', p, 72),
+    lambda p: kicker('nº 4', p) + ital('He has opinions<br>about who sits<br>next to you.', p, 80),
+    lambda p: kicker('nº 5', p) + ital('He does not text<br>"thinking of you."<br>He turns up.', p, 80),
     lambda p: kicker('the only love language I read in', p) + ital('Leave marks,<br>not texts.', p, 108) + rule(),
 ])
 
 # ---------------------------------------------------------------------------
-# 5 - THU DEC 10, MIDDAY, carousel. MM romance, the open door (Heated Rivalry
-#     search window). Kiss the Villain r6; Him r5; To Catch a Firefly r5.
-#     Honest frame from the authors doc. No plot claims.
-#     Tag @author.rinakent (TikTok) / @author_rina (Instagram).
+# 5 - THU DEC 10, MIDDAY, carousel (4). MM romance, QUESTION-LED: ask first, then
+#     two of hers. Kiss the Villain r6; For the Fans r6 (Nyla K; Sharon put it here).
+#     Tag Rina Kent: @author.rinakent (TikTok) / @author_rina (Instagram).
 #     Payoff: Two is better than one.
 # ---------------------------------------------------------------------------
 carousel(5, [
     lambda p: kicker('mm romance books', p) + head('Finished<br>Heated Rivalry?', p, 70)
-        + ital('read these next.', p, 82) + rule() + small('swipe', p, 28),
-    lambda p: kicker('nº 1', p) + head('Kiss the<br>Villain', p, 88) + small('Rina Kent', p, 30) + rule()
+        + ital('tell me the MM book<br>that got you first.', p, 70) + rule()
+        + small('I mostly read dark romance · mine next', p, 26),
+    lambda p: kicker('mine · nº 1', p) + head('Kiss the<br>Villain', p, 88) + small('Rina Kent', p, 30) + rule()
         + ital('Six stars. The one<br>that got me first.', p, 64),
-    lambda p: kicker('nº 2', p) + head('Him', p, 130) + small('Sarina Bowen &amp; Elle Kennedy', p, 26) + rule()
-        + ital('Five stars. A sports<br>romance I would<br>hand over again.', p, 62),
-    lambda p: kicker('nº 3', p) + head('To Catch<br>a Firefly', p, 84) + small('Emmy Sanders', p, 30) + rule()
-        + ital('Five stars. The other<br>one I will<br>vouch for.', p, 62),
-    lambda p: kicker('honest disclaimer', p)
-        + ital('I mostly read<br>dark romance.<br>These are the MM books<br>that got me.', p, 64),
-    lambda p: kicker('the math on all three', p) + ital('Two is better<br>than one.', p, 108) + rule(),
+    lambda p: kicker('mine · nº 2', p) + head('For the<br>Fans', p, 96) + small('Nyla K', p, 30) + rule()
+        + ital('Six stars. Then this<br>one finished the job.', p, 64),
+    lambda p: kicker('the math on both', p) + ital('Two is better<br>than one.', p, 108) + rule(),
 ])
 
 # ---------------------------------------------------------------------------
@@ -121,9 +122,9 @@ P['6'] = (COVERS[5], STORY, kicker('dark romance', COVERS[5]) + head('The one', 
           + small('reply with the title.', COVERS[5], 34), {'sym': 230})
 
 # ---------------------------------------------------------------------------
-# 7 - FRI DEC 11, evening, carousel. Audible Shelf: Bourbon and Lies (Victoria
-#     Wilder), 5 stars, narrated by Connor Crais & Samantha Brentmoor.
-#     Every plot line is from HER note, setup only, no twists.
+# 7 - FRI DEC 11, evening, carousel (5). Audible Shelf: Bourbon and Lies (Victoria
+#     Wilder), 5 stars, narrated by Connor Crais & Samantha Brentmoor. Plot lines are
+#     from HER words (the verdict slide is her wording, Dec 6). Setup only, no twists.
 #     Tag @ms_brentmoor (narrator; same handle on TikTok and Instagram).
 #     Payoff: Not my first rodeo.
 # ---------------------------------------------------------------------------
@@ -132,68 +133,63 @@ carousel(7, [
         + small('Victoria Wilder', p, 30) + rule()
         + ital('Witness protection.<br>A Kentucky ranch.<br>The Foxx brothers.', p, 58),
     lambda p: kicker('nº 1 · the setup', p) + ital('Laney is in witness<br>protection. A US marshal<br>drops her at the ranch.', p, 64),
-    lambda p: kicker('nº 2 · the brother', p) + ital('Grant swore off<br>women after losing<br>his girlfriend.', p, 72),
-    lambda p: kicker('nº 3 · the voices', p) + head('Two narrators', p, 66) + rule()
+    lambda p: kicker('nº 2 · the voices', p) + head('Two narrators', p, 66) + rule()
         + ital('Connor Crais and<br>Samantha Brentmoor.', p, 64)
         + small('her voice: beautiful,<br>easy on the ears', p, 28),
-    lambda p: kicker('nº 4 · the verdict', p) + head('Five stars.', p, 100) + rule()
-        + ital('It ends happy.<br>You are welcome.', p, 76),
+    lambda p: kicker('nº 3 · the verdict', p) + head('Five stars.', p, 96) + rule()
+        + ital('How hot and sweaty you get.<br>Laney and Grant, that connection.<br>How wicked and dirty he is with her.<br>How willing she is.', p, 46),
     lambda p: kicker('for the cowboy romance reader', p) + ital('Not my<br>first rodeo.', p, 112) + rule(),
 ])
 
 # ---------------------------------------------------------------------------
-# 8 - SAT DEC 12, MIDDAY, carousel. RE-RUN of week 2's post 8 (Fourth Wing list),
-#     which never posted. Same words, new cover colour. LIST post only.
-#     TikTok: @carissabroadbent @ravenkennedybooks @calliehartauthor @rachelgilligbooks.
-#     Instagram: nobody yet (handles still needed).
+# 8 - SAT DEC 12, MIDDAY, carousel (5). FANTASY ROMANCE, three of Sharon's picks.
+#     All r:6, f:false live. Weakest-recall tier: list post only, no plot claims.
+#     Slide 1 says "fantasy romance" outright. No tags: handles not confirmed.
+#     (The Stolen Fae, M.J. Lawrie, saved for a later week.)
 #     Payoff: Built for endurance.
 # ---------------------------------------------------------------------------
 carousel(8, [
-    lambda p: kicker('what to read after fourth wing', p) + head('My rarest<br>rating', p, 100)
-        + ital('went to these series.', p, 76) + rule() + small('from 240+ books · swipe', p, 28),
-    lambda p: kicker('nº 1', p) + head('Crowns of<br>Nyaxia', p, 86) + small('Carissa Broadbent', p, 28) + rule()
-        + ital('Six stars. The first<br>one I recommend<br>out loud.', p, 62),
-    lambda p: kicker('nº 2', p) + head('The Plated<br>Prisoner', p, 84) + small('Raven Kennedy', p, 28) + rule()
-        + ital('Six stars, and I was<br>unbearable the<br>whole way through.', p, 60),
-    lambda p: kicker('nº 3', p) + head('Quicksilver', p, 92) + small('Callie Hart', p, 28) + rule()
-        + ital('Six stars. Book one<br>and it already<br>owns me.', p, 62),
-    lambda p: kicker('nº 4', p) + head('The Shepherd<br>King', p, 80) + small('Rachel Gillig', p, 28) + rule()
-        + ital('Six stars. A duology,<br>so there is<br>no waiting.', p, 62),
+    lambda p: kicker('fantasy romance after fourth wing', p) + head('My rarest<br>rating', p, 100)
+        + ital('went to these three<br>fantasy series.', p, 72) + rule() + small('all fantasy romance · swipe', p, 28),
+    lambda p: kicker('nº 1', p) + head('Lady of<br>Darkness', p, 90) + small('Melissa K. Roehrich', p, 28) + rule()
+        + ital('Six stars. Fantasy<br>romance I will<br>argue for.', p, 62),
+    lambda p: kicker('nº 2', p) + head('Shadow Vein', p, 84) + small('The Veinbound Trilogy · L. Ann', p, 26) + rule()
+        + ital('Six stars. A whole<br>trilogy, and I<br>wanted more.', p, 62),
+    lambda p: kicker('nº 3', p) + head('Eyes of<br>Devious Burgundy', p, 66)
+        + small('An Age of War and Prophecy · Lacey Lehotzky', p, 24) + rule()
+        + ital('Six stars. The title<br>alone is a reason.', p, 62),
     lambda p: kicker('for a series that asks a lot of you', p) + ital('Built for<br>endurance.', p, 112) + rule(),
 ])
 
 # ---------------------------------------------------------------------------
-# 9 - SAT DEC 12, evening, carousel. Non-book. "book boyfriend".
-#     Payoff: No batteries required.
+# 9 - SAT DEC 12, evening, carousel (4). NEW THEME: "wrong answers only", the
+#     comment-bait format. Dark humour, no book named.
+#     Payoff: Ride or die. Mostly ride.
 # ---------------------------------------------------------------------------
 carousel(9, [
-    lambda p: kicker('book boyfriend', p) + head('Real life', p, 110)
-        + ital('has some<br>explaining to do.', p, 82) + rule() + small('swipe', p, 28),
-    lambda p: kicker('nº 1', p) + ital('He says "we need<br>to talk." It is<br>about the dishwasher.', p, 72),
-    lambda p: kicker('nº 2', p) + ital('He texts "k."<br>Yours wrote<br>a vow.', p, 84),
-    lambda p: kicker('nº 3', p) + ital('He cannot find the<br>parking space. Yours<br>commands an army.', p, 70),
-    lambda p: kicker('nº 4', p) + ital('You have standards now.<br>It is entirely the<br>library\'s fault.', p, 70),
-    lambda p: kicker('the one on the page', p) + ital('No batteries<br>required.', p, 108) + rule(),
+    lambda p: kicker('dark romance · wrong answers only', p) + head('Touch her<br>and die', p, 96)
+        + ital('what does it<br>actually mean?', p, 76) + rule() + small('comment yours · swipe', p, 28),
+    lambda p: kicker('ours', p) + ital('He will commit<br>a felony over<br>a text message.', p, 80),
+    lambda p: kicker('also ours', p) + ital('HR is not coming.<br>Neither is the man<br>who touched her.', p, 76),
+    lambda p: kicker('and she is fine with it', p) + ital('Ride or die.<br>Mostly ride.', p, 108) + rule(),
 ])
 
 # ---------------------------------------------------------------------------
-# 10 - SUN DEC 13, evening, carousel. Dark military lane: "after K.M. Moronova".
-#      Four more military books, all r:5 live, f:false. Rating-only lines, no
-#      plot claims. Lexie Axelson tagged (@authorlexieaxelson TikTok /
-#      @lexieaxelson Instagram) for Scarred Executioners.
+# 10 - SUN DEC 13, evening, carousel (5). Dark military, QUESTION-LED. Sharon's
+#      order: What I Should Have Done on photo 2, Under His Command on 3, then
+#      Scarred Executioners. All r:5, f:false. (Elite Forces, Ashfall saved.)
+#      Tag Lexie Axelson (@authorlexieaxelson TikTok / @lexieaxelson Instagram).
 #      Payoff: Eyes down, chin up.
 # ---------------------------------------------------------------------------
 carousel(10, [
     lambda p: kicker('dark military romance', p) + head('Out of<br>Moronova?', p, 96)
-        + ital('the military books<br>I would hand you next.', p, 66) + rule() + small('swipe', p, 28),
-    lambda p: kicker('nº 1', p) + head('Scarred<br>Executioners', p, 76) + small('Lexie Axelson', p, 28) + rule()
-        + ital('Two books in, two five<br>stars. Waiting on three.', p, 60),
+        + ital('tell me what to read<br>next. Here are mine.', p, 66) + rule() + small('swipe', p, 28),
+    lambda p: kicker('nº 1', p) + head('What I Should<br>Have Done', p, 74) + small('R.L. Atkinson', p, 28) + rule()
+        + ital('Five stars. Do not<br>make me explain<br>myself.', p, 62),
     lambda p: kicker('nº 2', p) + head('Under His<br>Command', p, 84) + small('Rhea Harp', p, 28) + rule()
         + ital('Five stars. Another one<br>I will lend and<br>never see again.', p, 60),
-    lambda p: kicker('nº 3', p) + head('Elite Forces', p, 88) + small('Hilary Storm', p, 28) + rule()
-        + ital('Five stars. My military<br>shelf is a section now.<br>Yes, I built it.', p, 58),
-    lambda p: kicker('nº 4', p) + head('What I Should<br>Have Done', p, 74) + small('R.L. Atkinson', p, 28) + rule()
-        + ital('Five stars. Do not<br>make me explain<br>myself.', p, 62),
+    lambda p: kicker('nº 3', p) + head('Scarred<br>Executioners', p, 76) + small('Lexie Axelson', p, 28) + rule()
+        + ital('Two books in, two five<br>stars. Waiting on three.', p, 60),
     lambda p: kicker('for the military shelf', p) + ital('Eyes down,<br>chin up.', p, 112) + rule(),
 ])
 
