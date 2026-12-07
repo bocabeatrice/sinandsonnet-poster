@@ -57,7 +57,7 @@ P['2a'] = ('bur', FEED,
   from render.py, then build the slides' text with those palettes. Slides 2+ of a
   carousel alternate the other two colors. Keep the "Last cover" line below
   updated every week.
-  **Last cover used: bur (w3-10, Sun Dec 13; week 3 planned, pending approval). Week 4 Monday starts on ivory.**
+  **Last cover used: bur (w3-10, Sun Dec 13). Week 4 Monday starts on ivory.**
 - **size** — `FEED` (1080×1350, grid and carousels) or `STORY` (1080×1920,
   stories and reels).
 - **opts** — `{'sym': 170}` puts the ribbon-S mark at the top (170 for feed,
@@ -127,17 +127,25 @@ rather than quietly changing the look.
   Impulsive · Takes direction well · I make bad decisions · Don't handle
   with care · Five stars, would ride again · Built for endurance · I have no
   safe word · Morally inflexible. TikTok versions (1080x1920) are made by
-  `weeks/week2_tiktok.py` and live in `tiktok/week2/`. Results go here on
-  Dec 6.
+  `weeks/week2_tiktok.py` and live in `tiktok/week2/`.
+- **Week 2 results (TikTok views, Sharon, Dec 6):** Mon 427 · Tue 401 · Wed 369 ·
+  Thu 259 · Fri 116 · Sat 372 · Sun 129 (Sunday only hours old). Every carousel
+  beat week 1's single images (150-180) but none reached House rules (925).
+  Reader's-life hooks won (Mon four signs, Wed tier ranking); the author-name
+  list lost (Fri 116): strangers don't know the names yet.
 - **Week 2 delivery note (Dec 6):** Saturday's midday post (w2-8, Fourth Wing list)
   never posted: GitHub's scheduled midday run did not fire on Dec 5 (no run between
   11:52 and 22:42 UTC). Every other week-2 post went out. Re-planned as w3-8 with a
   new cover colour. GitHub cron can skip runs, so check the log each Sunday.
-- **Week 3 (Dec 7-13), built Dec 6, pending approval:** `weeks/week3.py`. Covers
+- **Week 3 (Dec 7-13), approved and queued Dec 6:** `weeks/week3.py`. Covers
   bur/ivory/ink/bur/ivory/ink/bur/ivory/ink/bur. Payoff slogans planned: Edging my way
   through the week · Don't stop. · Leave marks, not texts · Two is better than one ·
   Not my first rodeo · Built for endurance (re-run) · Ride or die. Mostly ride. · Eyes
-  down, chin up. First narrator post and first audiobook-note post.
+  down, chin up. First narrator post and first audiobook-note post. After Sharon's review:
+  7 of 10 posts are humour/terms/questions, slide counts 4-7, first Dark Romance
+  Dictionary (Mon) and first wrong-answers-only (Sat). For the Fans (Nyla K) is MM
+  (Sharon confirmed). Saved for later: The Stolen Fae, Elite Forces, Ashfall,
+  To Catch a Firefly, Him.
 - **After approval, every week:** render the TikTok versions (copy
   `weeks/week2_tiktok.py`), save them in `tiktok/week<n>/`, and republish
   that week's page with the TikTok images in place of the feed images
