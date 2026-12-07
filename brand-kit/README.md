@@ -30,6 +30,14 @@ P['2a'] = ('bur', FEED,
 
 - **palette** — `'ink'` (near-black), `'ivory'` (cream), `'bur'` (deep burgundy).
   Alternate them across a carousel; don't run two of the same back to back.
+- **★ Vary the hooks (Sharon's rule, Dec 6 2026, standing).** Week 2 and the first
+  Week 3 draft opened almost every post with a number ("Four signs", "Four books",
+  "Four of them"). Never use a "Four/Five/Three ___" first slide more than once a
+  week, and never open two posts the same way. Rotate formats: POV, a question to the
+  viewer ("Finished Heated Rivalry?"), a confession ("Red flags I would marry
+  immediately"), a callout, a gap/tease, a single-title spotlight. The list can still
+  run inside the post as nº 1, 2, 3; the hook just shouldn't announce a count. Check
+  all ten slide 1s side by side before showing her.
 - **★ Cover color rotation (Sharon's rule, Dec 2 2026).** Slide 1 of every post is
   its cover on TikTok, so covers must NOT all be black (Mon-Wed of week 2 were).
   Rotate the cover **ink → bur → ivory → ink…**, one step per post in posting
