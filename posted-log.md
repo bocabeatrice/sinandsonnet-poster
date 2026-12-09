@@ -34,3 +34,7 @@
 | 2026-12-05 07:58 PM | w2-9 | feed | facebook | https://www.facebook.com/1469142469611452_122111016747557949 |
 | 2026-12-06 07:10 PM | w2-10 | feed | instagram | https://www.instagram.com/p/DgoHHI2jAru/ |
 | 2026-12-06 07:10 PM | w2-10 | feed | facebook | https://www.facebook.com/1469142469611452_122111555205557949 |
+| 2026-12-08 08:52 PM | w3-1 | feed | instagram | https://www.instagram.com/p/DgtcardF7TI/ |
+| 2026-12-08 08:52 PM | w3-1 | feed | facebook | https://www.facebook.com/1469142469611452_122112714741557949 |
+| 2026-12-08 08:52 PM | w3-3 | story | instagram | story 18138481600708461 |
+| 2026-12-08 08:52 PM | w3-3 | story | facebook | story 1311927271107750 |
