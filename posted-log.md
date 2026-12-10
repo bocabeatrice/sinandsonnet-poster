@@ -38,3 +38,5 @@
 | 2026-12-08 08:52 PM | w3-1 | feed | facebook | https://www.facebook.com/1469142469611452_122112714741557949 |
 | 2026-12-08 08:52 PM | w3-3 | story | instagram | story 18138481600708461 |
 | 2026-12-08 08:52 PM | w3-3 | story | facebook | story 1311927271107750 |
+| 2026-12-10 01:03 PM | w3-5 | feed | instagram | https://www.instagram.com/p/DgxwPenmahi/ |
+| 2026-12-10 01:03 PM | w3-5 | feed | facebook | https://www.facebook.com/1469142469611452_122113415265557949 |
