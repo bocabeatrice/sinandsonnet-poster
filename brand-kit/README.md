@@ -146,6 +146,13 @@ rather than quietly changing the look.
   Dictionary (Mon) and first wrong-answers-only (Sat). For the Fans (Nyla K) is MM
   (Sharon confirmed). Saved for later: The Stolen Fae, Elite Forces, Ashfall,
   To Catch a Firefly, Him.
+- **Week 3 delivery FAILED on Instagram/Facebook (checked Sun Dec 13, 10:40am ET):** of the nine
+  posts due Mon-Sat only four went out (w3-1 a day late, w3-3, w3-5, w3-8). Missed: w3-2,
+  w3-4, w3-6, w3-7, w3-9. Cause: GitHub starts scheduled runs hours late (logs show evening
+  runs arriving 1-3am ET), so post.py says "not posting time" and does nothing. A fix is
+  proposed to Sharon and NOT yet applied. So week 3 cannot test the new content mix on
+  Instagram; judge it on TikTok numbers (asked Dec 13).
+- **Week 4 (Dec 14-20), built Dec 13, awaiting approval:** `weeks/week4.py`.
 - **After approval, every week:** render the TikTok versions (copy
   `weeks/week2_tiktok.py`), save them in `tiktok/week<n>/`, and republish
   that week's page with the TikTok images in place of the feed images
