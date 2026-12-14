@@ -4,6 +4,7 @@ and the Sin & Sonnet Facebook Page.
 Modes (first argument):
   check  - confirm the key works and find the Page + Instagram account; posts nothing
   post   - post every approved item scheduled for today or earlier (only at posting time)
+  wait   - started early: sleep until today's posting time, then post (the scheduled runs)
   force  - post the next approved item right now, whatever its date (used for tests)
 
 Each item in queue.json:
@@ -42,6 +43,9 @@ EASTERN = ZoneInfo("America/New_York")
 POST_HOURS = (19, 20, 21, 22)          # evening: the daily main post
 MIDDAY_HOURS = (12, 13, 14)            # midday: the book-talk posts (Tue/Thu/Sat)
 SLOT_HOURS = {"evening": POST_HOURS, "midday": MIDDAY_HOURS}
+# Earliest time (Eastern) each slot may post. Any run after this posts, however late.
+SLOT_START = {"evening": (19, 10), "midday": (12, 25)}
+MAX_WAIT_HOURS = 5
 IG_USERNAME = "sinandsonnet"
 REPO = os.environ.get("GITHUB_REPOSITORY", "bocabeatrice/sinandsonnet-poster")
 BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
@@ -255,36 +259,51 @@ def main():
     def slot_of(i):
         return i.get("slot", "evening")
 
-    def in_window(i):
-        return now.hour in SLOT_HOURS.get(slot_of(i), POST_HOURS)
-
-    if mode == "post" and now.hour not in (POST_HOURS + MIDDAY_HOURS):
-        print(f"It's {now:%H:%M} Eastern, not posting time. Nothing to do.")
-        return
-
     def pending(i):
         done = i.get("results", {})
-        return i.get("approved") and any(p not in done for p in i.get("platforms", []))
+        return (i.get("approved") and not i.get("skipped")
+                and any(p not in done for p in i.get("platforms", [])))
+
+    from datetime import timedelta
+    yesterday = (now.date() - timedelta(days=1)).isoformat()
+
+    def started(i):
+        """True once the item's posting time has arrived (Eastern)."""
+        if i.get("post_on", "9999") < today:
+            return True
+        start = SLOT_START.get(slot_of(i), SLOT_START["evening"])
+        return (now.hour, now.minute) >= start
+
+    if mode == "wait":
+        # Started early (GitHub often runs late, so the workflow wakes up hours ahead):
+        # sleep until today's posting time, then post as normal.
+        todays = [i for i in items if pending(i) and i.get("post_on") == today]
+        if todays and not any(started(i) for i in todays):
+            first = min(SLOT_START.get(slot_of(i), SLOT_START["evening"]) for i in todays)
+            target = now.replace(hour=first[0], minute=first[1], second=0, microsecond=0)
+            secs = (target - now).total_seconds()
+            if 0 < secs <= MAX_WAIT_HOURS * 3600:
+                print(f"Waiting {secs/60:.0f} minutes until {target:%H:%M} Eastern...")
+                time.sleep(secs)
+                now = datetime.now(EASTERN)
+        mode = "post"
 
     if mode == "force":
         due = [i for i in items if pending(i)][:1]
     else:
-        from datetime import timedelta
-        yesterday = (now.date() - timedelta(days=1)).isoformat()
-        # Only today's (or a missed yesterday's) items, and only in that item's own
-        # window. Anything older is skipped so nothing she already posted by hand
-        # gets posted twice.
+        # Today's items once their time has come, plus anything from yesterday that
+        # was missed (GitHub sometimes runs hours late). Older items are skipped so
+        # nothing she already posted by hand goes up twice.
         due = [i for i in items if pending(i)
                and yesterday <= i.get("post_on", "9999") <= today
-               and in_window(i)]
+               and started(i)]
         old = [i["id"] for i in items if pending(i) and i.get("post_on", "9999") < yesterday]
         if old:
             print("::warning::Skipped old items (more than a day late): " + ", ".join(old))
         waiting = [i["id"] for i in items if pending(i)
-                   and yesterday <= i.get("post_on", "9999") <= today
-                   and not in_window(i)]
+                   and i.get("post_on") == today and not started(i)]
         if waiting:
-            print("Waiting for their own posting window: " + ", ".join(waiting))
+            print("Not time yet for: " + ", ".join(waiting))
     if not due:
         print("Nothing approved is due. Ask Claude for the next line-up.")
         return

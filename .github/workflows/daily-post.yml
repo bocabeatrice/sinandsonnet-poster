@@ -2,29 +2,20 @@ name: Sin & Sonnet daily post
 
 on:
   schedule:
-    # Two windows a day. An item's "slot" in queue.json decides which one it uses;
-    # no slot means evening, so older entries behave exactly as before.
-    # GitHub runs on UTC, so each window has lines for winter (EST) and summer (EDT),
-    # and later wake-ups retry if GitHub started a run late.
-    #
-    # Evening, about 7:15pm Eastern — the daily main post (posts 7pm-10:59pm).
-    - cron: "15 23 * * *"
-    - cron: "15 0 * * *"
-    - cron: "15 1 * * *"
-    - cron: "15 2 * * *"
-    - cron: "15 3 * * *"
-    # Midday, about 12:15pm Eastern — the book-talk posts (posts 12pm-2:59pm).
-    - cron: "15 16 * * *"
-    - cron: "15 17 * * *"
-    - cron: "15 18 * * *"
-    - cron: "15 19 * * *"
+    # GitHub often starts scheduled runs late (sometimes hours late) or drops them,
+    # so the robot wakes up EVERY hour. A run that starts before posting time
+    # (7:10pm Eastern) waits inside the job until then; a run that starts late posts
+    # straight away, and anything missed yesterday is caught up on the next run.
+    # The concurrency group below stops two runs posting at once.
+    - cron: "7 * * * *"
+    - cron: "37 20,21,22,23 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "check = test the key only (posts nothing). force = post the next approved item now."
+        description: "post = post whatever is due now. check = test the key only (posts nothing). force = post the next approved item now, whatever its date."
         type: choice
-        options: [check, force]
-        default: check
+        options: [post, check, force]
+        default: post
 
 permissions:
   contents: write
@@ -36,6 +27,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
 
@@ -46,7 +38,7 @@ jobs:
       - name: Post to Instagram and Facebook
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
-        run: python post.py "${{ github.event.inputs.mode || 'post' }}"
+        run: python post.py "${{ github.event.inputs.mode || 'wait' }}"
 
       - name: Save the line-up and log
         if: always()
@@ -54,4 +46,7 @@ jobs:
           git config user.name "Sin & Sonnet Poster"
           git config user.email "actions@users.noreply.github.com"
           git add queue.json posted-log.md
-          git diff --cached --quiet || (git commit -m "Posted to Instagram/Facebook" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Posted to Instagram/Facebook"
+            for n in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
+          fi
