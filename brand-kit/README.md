@@ -57,7 +57,8 @@ P['2a'] = ('bur', FEED,
   from render.py, then build the slides' text with those palettes. Slides 2+ of a
   carousel alternate the other two colors. Keep the "Last cover" line below
   updated every week.
-  **Last cover used: bur (w3-10, Sun Dec 13). Week 4 Monday starts on ivory.**
+  **★ Sharon, Dec 13: ONE post a day, evening only, no midday, no stories. The cover changes every day bur -> ivory -> ink -> bur.**
+  **Last cover used: bur (w3-10, Sun Dec 13). Week 4 (planned) runs ivory, ink, bur, ivory, ink, bur, ivory, so week 5 Monday starts on ink.**
 - **size** — `FEED` (1080×1350, grid and carousels) or `STORY` (1080×1920,
   stories and reels).
 - **opts** — `{'sym': 170}` puts the ribbon-S mark at the top (170 for feed,
@@ -152,7 +153,15 @@ rather than quietly changing the look.
   runs arriving 1-3am ET), so post.py says "not posting time" and does nothing. A fix is
   proposed to Sharon and NOT yet applied. So week 3 cannot test the new content mix on
   Instagram; judge it on TikTok numbers (asked Dec 13).
-- **Week 4 (Dec 14-20), built Dec 13, awaiting approval:** `weeks/week4.py`.
+- **Week 3 TikTok views (Sharon, Dec 13):** Mon dictionary 487 · Tue midday narrators 42 ·
+  Wed red flags 819 (best since House rules) · Thu MM 371 · Fri not posted · Sat (Friday's
+  Bourbon and Lies) 226 · Sun Moronova 22 after a few minutes. Vulgar / insinuating wins; the
+  narrator post and the title-led audiobook post lost. Sharon dropped midday posting.
+- **Week 4 (Dec 14-20), built Dec 13, awaiting approval:** `weeks/week4.py`, seven posts:
+  forbidden ranked, dictionary vol. 2, red flags part two, Credence (one book), Christmas
+  grandma, Ruby M. Darling, naughty list. Saved for week 5: "why we like him aggressive",
+  why choose / more than one, Goodreads "they forgot a category", 2026 reading wrapped,
+  Threshing Day romantasy list.
 - **After approval, every week:** render the TikTok versions (copy
   `weeks/week2_tiktok.py`), save them in `tiktok/week<n>/`, and republish
   that week's page with the TikTok images in place of the feed images

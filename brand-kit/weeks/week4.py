@@ -17,7 +17,7 @@ from render import *  # noqa: F401,F403
 
 OUT = 'out/week4'
 LAST_COVER = 'bur'          # w3-10
-N_POSTS = 10
+N_POSTS = 7
 COVERS = cover_palettes(LAST_COVER, N_POSTS)
 P = {}
 
@@ -48,83 +48,58 @@ def payoff(k, i, s=108):
     return lambda p: kicker(k, p) + ital(i, p, s) + rule()
 
 
-# 1 - MON DEC 14, evening. TREND: Goodreads Choice has no dark romance category.
+# Sharon, Dec 13: ONE post a day (no midday, no stories), cover colour changes every
+# day bur -> ivory -> ink -> bur. Lean into the vulgar / insinuating posts: week 3's
+# red flags (819 TikTok views) and dictionary (487) beat everything else.
+
+# 1 - MON DEC 14. FORBIDDEN ROMANCE, ranked (Sharon's request, Dec 13). Counts down 4 -> 1.
+#     (The Goodreads "they forgot a category" post is saved for later.)
 carousel(1, [
-    cover('goodreads choice awards 2026', 'They forgot<br>a category', 'dark romance.<br>so we did it.', 82, 76),
-    item('award nº 1', 'Best<br>villain', 'He did it all<br>for her. She did<br>not ask.', 96, 70),
-    item('award nº 2', 'Best<br>grovel', 'On both knees.<br>For one hundred<br>pages. Minimum.', 96, 70),
-    item('award nº 3', 'Best use of<br>"mine"', 'Said once.<br>Quietly. We<br>all felt it.', 80, 74),
-    item('award nº 4', 'Worst choice<br>we supported', 'She went back.<br>We cheered.', 68, 78),
-    payoff('lifetime achievement: book boyfriends', 'No batteries<br>required.', 104),
+    cover('forbidden romance tropes', 'Forbidden,<br>ranked', 'by how fast it would<br>ruin Christmas dinner.', 100, 66),
+    item("nº 4 · brother's best friend", "Brother's<br>best friend", 'He was told<br>"not her."<br>He took it as a dare.', 78, 68),
+    item("nº 3 · dad's best friend", "Dad's<br>best friend", 'He calls your dad<br>by his first name.<br>And you "sweetheart."', 84, 66),
+    item('nº 2 · stepbrother', 'Stepbrother', 'Same last name.<br>Separate bedrooms.<br>Allegedly.', 84, 72),
+    item('nº 1 · stepdad', 'Stepdad', 'Ranked number one.<br>Do not tell<br>my mother.', 96, 72),
+    payoff('house rules, forbidden edition', 'Strict rules,<br>loose morals.', 100),
 ])
 
-# 2 - TUE DEC 15, MIDDAY. BOOK POST. TREND: Threshing Day won Best Romantasy.
+# 2 - TUE DEC 15. DARK ROMANCE DICTIONARY, vol. 2.
 carousel(2, [
-    cover('romantasy recommendations', 'Threshing<br>Day won.<br>Now what?', 'my six star<br>fantasy romance.', 92, 68),
-    book('nº 1', 'Crowns of<br>Nyaxia', 'Carissa Broadbent', 'Six stars.<br>No hesitation.', 86, 68),
-    book('nº 2', 'Quicksilver', 'Callie Hart', 'Six stars. If you<br>need somewhere to<br>go next, go here.', 74, 62),
-    book('nº 3', 'The Plated<br>Prisoner', 'Raven Kennedy', 'Six stars. A rare<br>one for me.', 82, 66),
-    payoff('how I like my six star series', 'Hardcover,<br>soft limits.', 108),
-])
-
-# 3 - TUE DEC 15, evening. DARK ROMANCE DICTIONARY, vol. 2.
-carousel(3, [
     cover('dark romance dictionary · vol. 2', 'Words your<br>mother should<br>not google', 'defined.', 74, 96),
-    item('term nº 1', 'Grovel', 'The part where<br>he finally suffers.<br>We take notes.', 100, 68),
+    item('term nº 1', 'Grovel', 'The part where he<br>finally gets on<br>his knees.', 100, 70),
     item('term nº 2', 'Forced<br>proximity', 'One bed.<br>One cabin.<br>Zero self control.', 82, 74),
     item('term nº 3', 'Praise kink', 'Two words and<br>a grown woman<br>forgets her PIN.', 82, 72),
-    item('term nº 4', 'He falls<br>first', 'And harder.<br>And makes it<br>everyone\'s problem.', 92, 68),
+    item('term nº 4', 'Size<br>difference', 'She needs a step<br>stool to kiss him.<br>He prefers kneeling.', 92, 66),
     payoff('how a proper grovel starts', 'Kneel<br>for me.', 136),
 ])
 
-# 4 - WED DEC 16, evening. POV.
-carousel(4, [
-    cover('every romance reader', 'POV: you said<br>"one more<br>chapter"', 'it was 11pm.', 72, 92),
-    line('1:07am', 'He is about to<br>find out she lied.<br>I cannot possibly<br>leave now.', 72),
-    line('3:40am', 'Reading on the<br>floor because<br>the charger<br>is short.', 80),
-    line('6:00am · the alarm', '"Time to<br>get up."', 110),
-    payoff('me, to the alarm', 'Make me.', 140),
+# 3 - WED DEC 16. RED FLAGS, PART TWO (part one = 819 TikTok views, the week's best).
+carousel(3, [
+    cover('possessive book boyfriends', 'Red flags,<br>part two', 'you asked<br>for more.', 100, 82),
+    line('nº 1', 'He tells you<br>to count.<br>Out loud.', 88),
+    line('nº 2', 'He holds<br>the door.<br>And your wrists.', 88),
+    line('nº 3', 'He learned your<br>schedule before<br>your name.', 80),
+    line('nº 4', 'He keeps the ribbon<br>from your hair<br>in his pocket.<br>Every day.', 70),
+    line('nº 5', 'He apologizes<br>with his mouth.<br>Not with words.', 80),
+    payoff('my answer to every one of them', 'Green<br>light only.', 120),
 ])
 
-# 5 - THU DEC 17, MIDDAY. BOOK POST, question-led. Credence r6, Legacy of Gods r6.
-carousel(5, [
+# 4 - THU DEC 17. ONE BOOK, question-led. Credence r6 (f:false). No plot claims.
+carousel(4, [
     cover('desert island dark romance', 'Which book<br>would you pay<br>to read for the<br>first time again?', 'mine next.', 58, 80),
-    book('mine · nº 1', 'Credence', 'Penelope Douglas', 'Six stars. I would<br>give up the memory<br>just to get it back.', 96, 60),
-    book('mine · nº 2', 'Legacy<br>of Gods', 'Rina Kent', 'Six stars. Wipe my<br>memory and hand me<br>book one.', 90, 60),
+    book('mine', 'Credence', 'Penelope Douglas', 'Six stars. I would<br>give up the memory<br>just to get it back.', 96, 60),
+    line('your turn', 'Tell me yours.<br>I am adding it<br>to my list.', 88),
     lambda p: kicker('for after a book like that', p) + ital('Aftercare<br>provider.', p, 112) + rule()
         + small('applications open', p, 30),
 ])
 
-# 6 - THU DEC 17, evening, STORY. Comment bait.
-P['6'] = (COVERS[5], STORY, kicker('dark romance · pick one', COVERS[5]) + head('Mask or<br>uniform?', COVERS[5], 108)
-          + ital('choose carefully.<br>he is waiting.', COVERS[5], 84) + rule()
-          + small('reply with one word.', COVERS[5], 34), {'sym': 230})
 
-# 7 - FRI DEC 18, evening. SEASONAL: year-end reading wrap.
-carousel(7, [
-    cover('romance reader year in review', 'Your 2026<br>Reading<br>Wrapped', 'be honest.', 96, 92),
-    line('your top genre', '"Dark."<br>Followed closely<br>by "darker."', 88),
-    line('hours of sleep lost', 'All of<br>them.', 130),
-    line('men you forgave', 'Every one.<br>Including him<br>with the knife.', 84),
-    line('money saved on books', 'None. You bought<br>the special<br>edition too.', 76),
-    line('your most used sentence', '"Do not talk to me,<br>I am at the<br>good part."', 72),
-    payoff('2026, summed up', 'A throbbing<br>good time.', 104),
-])
-
-# 8 - SAT DEC 19, MIDDAY. BOOK POST. Ruby M. Darling: three books, all 6 stars.
-carousel(8, [
-    cover('dark college romance books', 'Six stars.<br>Then six<br>stars again.', 'one author did<br>this to me.', 86, 72),
-    book('the duet', 'Speak &amp;<br>Stutter', 'Rayne-Moore University · Ruby M. Darling', 'Both books.<br>Six stars each.', 90, 68),
-    book('and then', 'Scream', 'Duchess &amp; Devils · Ruby M. Darling', 'Six stars. Book one<br>of a new duet.', 104, 62),
-    payoff('how I like my dark romance', "Don't ask<br>nicely.", 120),
-])
-
-# 9 - SAT DEC 19, evening. SEASONAL: Christmas dinner.
+# 5 - FRI DEC 18. SEASONAL: Christmas dinner.
 def said(k, say, means, s=70):
     return lambda p: kicker(k, p) + ital(say, p, s) + rule() + small(means, p, 34)
 
 
-carousel(9, [
+carousel(5, [
     lambda p: kicker('christmas with a romance reader', p) + head('"So what<br>are you<br>reading?"', p, 92)
         + ital('grandma, at dinner.', p, 66) + rule() + small('swipe', p, 28),
     said('what I say', '"A love story."', 'what I mean: he kidnapped her first.', 90),
@@ -133,12 +108,20 @@ carousel(9, [
     payoff('what I want to say', "F*ck off,<br>I'm reading.", 108),
 ])
 
-# 10 - SUN DEC 20, evening. SEASONAL: naughty list.
-carousel(10, [
+# 6 - SAT DEC 19. BOOK POST. Ruby M. Darling: three books, all 6 stars.
+carousel(6, [
+    cover('dark college romance books', 'Six stars.<br>Then six<br>stars again.', 'one author did<br>this to me.', 86, 72),
+    book('the duet', 'Speak &amp;<br>Stutter', 'Rayne-Moore University · Ruby M. Darling', 'Both books.<br>Six stars each.', 90, 68),
+    book('and then', 'Scream', 'Duchess &amp; Devils · Ruby M. Darling', 'Six stars. Book one<br>of a new duet.', 104, 62),
+    payoff('how I like my dark romance', "Don't ask<br>nicely.", 120),
+])
+
+# 7 - SUN DEC 20. SEASONAL: naughty list.
+carousel(7, [
     cover('romance reader naughty list', 'Santa has<br>seen your<br>Kindle', 'it is not<br>looking good.', 92, 78),
     line('offense nº 1', 'You highlighted<br>that part.<br>In two colors.', 82),
     line('offense nº 2', 'You told people<br>you read it<br>for the plot.', 82),
-    line('offense nº 3', 'You annotate<br>the spicy ones<br>with tabs.', 82),
+    line('offense nº 3', 'You read the<br>spicy chapter<br>twice. Out loud.', 82),
     line('offense nº 4', 'Your type is<br>a man who<br>should be<br>in prison.', 86),
     payoff('the verdict', 'Nº 1<br>Brat.', 160),
 ])
