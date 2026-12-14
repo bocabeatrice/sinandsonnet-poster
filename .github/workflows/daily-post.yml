@@ -45,8 +45,31 @@ jobs:
         run: |
           git config user.name "Sin & Sonnet Poster"
           git config user.email "actions@users.noreply.github.com"
-          git add queue.json posted-log.md
-          if ! git diff --cached --quiet; then
-            git commit -m "Posted to Instagram/Facebook"
-            for n in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
-          fi
+          git diff --quiet queue.json posted-log.md && exit 0
+          # Keep what this run posted, then lay it on top of the latest repo, so a
+          # change pushed while the robot was running (e.g. a new week) can't clash.
+          cp queue.json /tmp/q.json
+          git diff -U0 posted-log.md | grep '^+|' | cut -c2- > /tmp/new-log.txt || true
+          for n in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python - <<'PY'
+          import json
+          mine = {i["id"]: i for i in json.load(open("/tmp/q.json"))["items"]}
+          q = json.load(open("queue.json"))
+          for i in q["items"]:
+              m = mine.get(i["id"])
+              if m and m.get("results"):
+                  i.setdefault("results", {}).update(m["results"])
+                  if m.get("posted_at"):
+                      i["posted_at"] = m["posted_at"]
+          with open("queue.json", "w") as f:
+              json.dump(q, f, indent=2, ensure_ascii=False)
+              f.write("\n")
+          PY
+            cat /tmp/new-log.txt >> posted-log.md
+            git add queue.json posted-log.md
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Posted to Instagram/Facebook" && git push -q && exit 0
+            sleep 10
+          done
+          exit 1
