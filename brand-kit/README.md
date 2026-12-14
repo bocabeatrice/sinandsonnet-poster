@@ -58,7 +58,7 @@ P['2a'] = ('bur', FEED,
   carousel alternate the other two colors. Keep the "Last cover" line below
   updated every week.
   **★ Sharon, Dec 13: ONE post a day, evening only, no midday, no stories. The cover changes every day bur -> ivory -> ink -> bur.**
-  **Last cover used: bur (w3-10, Sun Dec 13). Week 4 (planned) runs ivory, ink, bur, ivory, ink, bur, ivory, so week 5 Monday starts on ink.**
+  **Last cover used: bur (w3-10, Sun Dec 13). Week 4 (queued Dec 13) runs ivory, ink, bur, ivory, ink, bur, ivory (w4-7, Sun Dec 20), so week 5 Monday starts on ink.**
 - **size** — `FEED` (1080×1350, grid and carousels) or `STORY` (1080×1920,
   stories and reels).
 - **opts** — `{'sym': 170}` puts the ribbon-S mark at the top (170 for feed,
@@ -157,11 +157,15 @@ rather than quietly changing the look.
   Wed red flags 819 (best since House rules) · Thu MM 371 · Fri not posted · Sat (Friday's
   Bourbon and Lies) 226 · Sun Moronova 22 after a few minutes. Vulgar / insinuating wins; the
   narrator post and the title-led audiobook post lost. Sharon dropped midday posting.
-- **Week 4 (Dec 14-20), built Dec 13, awaiting approval:** `weeks/week4.py`, seven posts:
+- **Week 4 (Dec 14-20), approved and queued Dec 13:** `weeks/week4.py`, seven posts:
   forbidden ranked, dictionary vol. 2, red flags part two, Credence (one book), Christmas
   grandma, Ruby M. Darling, naughty list. Saved for week 5: "why we like him aggressive",
   why choose / more than one, Goodreads "they forgot a category", 2026 reading wrapped,
   Threshing Day romantasy list.
+- **Robot fix (Dec 13, Sharon: "make sure GitHub posts every time"):** the workflow now
+  wakes every hour (plus extra runs 3:37-6:37pm ET); a run that starts early waits inside the
+  job until 7:10pm, a late run posts straight away, and yesterday's misses are caught up.
+  The save step merges with anything pushed meanwhile. Tested on w3-10 (posted 7:36pm Dec 13).
 - **After approval, every week:** render the TikTok versions (copy
   `weeks/week2_tiktok.py`), save them in `tiktok/week<n>/`, and republish
   that week's page with the TikTok images in place of the feed images
