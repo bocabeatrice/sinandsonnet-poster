@@ -652,6 +652,22 @@
       "posted_at": "2026-12-15T20:04-05:00"
     },
     {
+      "id": "x-1216-newcopy",
+      "kind": "feed",
+      "post_on": "2026-12-16",
+      "approved": true,
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "media": [
+        "media/x-1216-newcopy.jpg"
+      ],
+      "caption": "Tell me you read with one hand without telling me.\nI'll go first: I'm on my second copy. 🖤\n\n#darkromance #smuttok #booktok #highspice #sinandsonnet",
+      "ai_generated": false,
+      "slot": "midday"
+    },
+    {
       "id": "w4-3",
       "kind": "feed",
       "post_on": "2026-12-16",
