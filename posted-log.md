@@ -50,3 +50,5 @@
 | 2026-12-15 08:04 PM | w4-2 | feed | facebook | https://www.facebook.com/1469142469611452_122115444039557949 |
 | 2026-12-16 12:54 PM | x-1216-newcopy | feed | instagram | https://www.instagram.com/p/DhBL9fRCUAb/ |
 | 2026-12-16 12:54 PM | x-1216-newcopy | feed | facebook | https://www.facebook.com/1469142469611452_122115734241557949 |
+| 2026-12-16 07:10 PM | w4-3 | feed | instagram | https://www.instagram.com/p/DhB3DiCnecC/ |
+| 2026-12-16 07:10 PM | w4-3 | feed | facebook | https://www.facebook.com/1469142469611452_122115841653557949 |
