@@ -58,7 +58,7 @@ P['2a'] = ('bur', FEED,
   carousel alternate the other two colors. Keep the "Last cover" line below
   updated every week.
   **★ Sharon, Dec 13: ONE post a day, evening only, no midday, no stories. The cover changes every day bur -> ivory -> ink -> bur.**
-  **Last cover used: bur (w3-10, Sun Dec 13). Week 4 (queued Dec 13) runs ivory, ink, bur, ivory, ink, bur, ivory (w4-7, Sun Dec 20), so week 5 Monday starts on ink.**
+  **Last cover used: ivory (w4-7, Sun Dec 20). Week 5 (mock-ups built Dec 20, `weeks/week5.py`, not yet approved/queued) runs ink, bur, ivory, ink, bur, ivory, ink (w5-7, Sun Dec 27), so week 6 Monday starts on bur.**
 - **size** — `FEED` (1080×1350, grid and carousels) or `STORY` (1080×1920,
   stories and reels).
 - **opts** — `{'sym': 170}` puts the ribbon-S mark at the top (170 for feed,
