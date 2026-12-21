@@ -24,6 +24,7 @@ Needs the META_TOKEN secret (Sin & Sonnet system-user key). Uses only the Python
 import json
 import os
 import sys
+import subprocess
 import time
 import urllib.error
 import urllib.parse
@@ -111,6 +112,36 @@ def find_accounts():
     ig = chosen.get("instagram_business_account") or {}
     IG_ID = ig.get("id")
     return chosen.get("name", ""), ig.get("username", "")
+
+
+def refresh_from_origin():
+    """GitHub checks out the commit that *triggered* a run, not the newest one, so a run
+    that waited behind another run (or slept for hours) can hold an out-of-date queue and
+    post something that already went up. Pull the newest queue.json/posted-log.md first."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", BRANCH], check=True, timeout=120)
+        subprocess.run(["git", "reset", "-q", "--hard", f"origin/{BRANCH}"],
+                       check=True, timeout=60)
+    except Exception as e:  # never block posting on this; the per-post checks below still run
+        print(f"::warning::Couldn't refresh from GitHub: {e}")
+
+
+def done_on_origin(item_id, platform):
+    """True if the newest queue.json on GitHub already records this post as published."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return False
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", BRANCH], check=True, timeout=120)
+        out = subprocess.run(["git", "show", f"origin/{BRANCH}:{QUEUE_FILE}"], check=True,
+                             capture_output=True, text=True, timeout=60).stdout
+        for i in json.loads(out)["items"]:
+            if i["id"] == item_id and platform in i.get("results", {}):
+                return True
+    except Exception as e:
+        print(f"::warning::Couldn't double-check GitHub: {e}")
+    return False
 
 
 def media_url(path):
@@ -202,10 +233,30 @@ def post_instagram(item):
 
 # ---------------- Facebook Page ----------------
 
+def fb_find_existing(caption):
+    """Look at the Page's latest posts for one with the same caption (stops doubles)."""
+    if not caption.strip():
+        return None
+    try:
+        recent = api("GET", f"{PAGE_ID}/posts", PAGE_TOKEN,
+                     fields="message,permalink_url", limit="15")
+    except SystemExit:
+        return None
+    for m in recent.get("data", []):
+        if (m.get("message") or "").strip() == caption.strip():
+            return m.get("permalink_url") or f"https://www.facebook.com/{m['id']}"
+    return None
+
+
 def post_facebook(item):
     tok = PAGE_TOKEN
     if not tok:
         raise SystemExit("Couldn't get a posting key for the Facebook Page.")
+    if item["kind"] != "story":
+        found = fb_find_existing(item.get("caption", ""))
+        if found:
+            print("Already on Facebook, not posting twice.")
+            return found
     urls = [media_url(m) for m in item["media"]]
     caption = item.get("caption", "")
     kind = item["kind"]
@@ -288,6 +339,12 @@ def main():
                 now = datetime.now(EASTERN)
         mode = "post"
 
+    # Whatever happened while we slept or queued, start from the newest queue on GitHub.
+    refresh_from_origin()
+    with open(QUEUE_FILE) as f:
+        queue = json.load(f)
+    items = queue["items"]
+
     if mode == "force":
         due = [i for i in items if pending(i)][:1]
     else:
@@ -314,6 +371,9 @@ def main():
         results = item.setdefault("results", {})
         for platform in item.get("platforms", []):
             if platform in results:
+                continue
+            if mode != "force" and done_on_origin(item["id"], platform):
+                print(f"{item['id']} → {platform} is already recorded as posted, skipping.")
                 continue
             print(f"Posting {item['id']} ({item['kind']}) to {platform}...")
             try:

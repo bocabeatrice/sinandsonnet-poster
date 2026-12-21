@@ -30,6 +30,8 @@ jobs:
     timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # newest line-up, not the commit that triggered this run
 
       - uses: actions/setup-python@v5
         with:
