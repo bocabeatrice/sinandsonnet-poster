@@ -4,7 +4,7 @@ Week 5 (Dec 21 - Dec 27 2026). Built by the Sunday review task, Dec 20.
 Run from the repo root:   python3 brand-kit/weeks/week5.py
 
 - Covers continue from ivory (w4-7): ink, bur, ivory, ink, bur, ivory, ink.
-- 5 trope/humour/seasonal posts, 2 book posts. Slide counts 6,5,7,4,5,6,5. No hook repeated.
+- 5 trope/humour/seasonal posts, 2 book posts. Slide counts 6,6,7,4,5,6,5. No hook repeated.
 - Trends: Christmas week, year-end awards season, 2027 reading-challenge season.
 - Books checked on live shelf Dec 20: Elite Forces r5, Kiss of the Basilisk r6, The Bonds That Tie r6 (all f:false).
 """
@@ -59,24 +59,25 @@ carousel(1, [
     payoff('the book boyfriend, defined', 'No batteries<br>required.', 108),
 ])
 
-# 2 - TUE DEC 22 (bur). WRONG ANSWERS ONLY.
+# 2 - TUE DEC 22 (bur). WRONG ANSWERS ONLY. Sharon Dec 21: darker and more vulgar, keep "Make me."
 carousel(2, [
-    cover('wrong answers only', 'What does<br>he do for<br>a living?', 'dark romance hero edition.', 100, 62),
-    line('nº 1', 'Consultant.<br>Nobody asks<br>for what.', 90),
-    line('nº 2', 'Owns a gym.<br>Has never lifted.<br>Except you.', 84),
-    line('nº 3', 'Surgeon.<br>Steady hands.<br>Unsteady<br>intentions.', 84),
+    cover('wrong answers only', 'What does<br>he do for<br>a living?', 'dark romance edition.<br>the darker the better.', 100, 60),
+    line('nº 1', 'Consultant.<br>Nobody asks<br>for what.<br>Nobody who asked<br>is still breathing.', 74),
+    line('nº 2', 'Owns a gym.<br>Never lifts.<br>Except you.<br>Onto the counter.', 82),
+    line('nº 3', 'Surgeon.<br>Knows every nerve<br>in your body.<br>Hits them<br>on purpose.', 76),
+    line('nº 4', 'Funeral director.<br>Good with his hands.<br>Better at<br>keeping secrets.', 76),
     payoff('what she says when he gives an order', 'Make me.', 150),
 ])
 
-# 3 - WED DEC 23 (ivory). CHRISTMAS GIFTS.
+# 3 - WED DEC 23 (ivory). Sharon Dec 21: replaced the gifts post. Seasonal scene (grandma post won wk 4).
 carousel(3, [
-    cover('dark romance christmas gifts', 'What did<br>he wrap<br>for you?', 'do not shake it.', 100, 82),
-    item('gift nº 1', 'A red ribbon', 'Not for the box.<br>He has plans.<br>Detailed ones.', 96, 66),
-    item('gift nº 2', 'A key', 'To a house you<br>have never seen.<br>And cannot leave.', 120, 66),
-    item('gift nº 3', 'A necklace', 'With a tracker.<br>"For safety."', 100, 72),
-    item('gift nº 4', 'A dress', 'In your size.<br>He never<br>asked your size.', 120, 66),
-    item('gift nº 5', 'Himself', 'Wrapped. Kneeling.<br>Already forgiven.', 120, 66),
-    payoff('my thank-you note', 'Undress<br>to impress.', 124),
+    cover('dark romance book boyfriend · christmas', 'He is meeting<br>your family<br>tonight.', 'this will be a problem.', 88, 76),
+    line('to your dad', '"Respectfully, sir.<br>She is mine now."', 84),
+    line('to your ex, also at dinner', 'Your ex left early.<br>Nobody saw<br>him leave.', 84),
+    line('under the table', 'His hand.<br>Your thigh.<br>Grandma asking<br>about the pie.', 84),
+    line('when your mom asks how you met', '"Fate."<br>It was<br>surveillance.', 92),
+    line('on the way to the car', '"You were so good<br>tonight.<br>Now be bad<br>for me."', 80),
+    payoff('family christmas, survived', 'Safe word:<br>none.', 130),
 ])
 
 # 4 - THU DEC 24 (ink). CHRISTMAS EVE, question-led book post. Elite Forces r5 f:false.
