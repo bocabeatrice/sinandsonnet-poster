@@ -64,3 +64,5 @@
 | 2026-12-19 07:10 PM | w4-6 | feed | facebook | https://www.facebook.com/1469142469611452_122116858359557949 |
 | 2026-12-19 07:11 PM | w4-6 | feed | instagram | https://www.instagram.com/p/DhJlYh0mvCD/ |
 | 2026-12-19 07:11 PM | w4-6 | feed | facebook | https://www.facebook.com/1469142469611452_122116858935557949 |
+| 2026-12-20 07:10 PM | w4-7 | feed | instagram | https://www.instagram.com/p/DhMKO1XmpVB/ |
+| 2026-12-20 07:10 PM | w4-7 | feed | facebook | https://www.facebook.com/1469142469611452_122117150043557949 |
