@@ -171,3 +171,14 @@ rather than quietly changing the look.
   that week's page with the TikTok images in place of the feed images
   (same file names). Instagram and Facebook post on their own, so the page's
   Save buttons are only used for TikTok. Done this way for week 2 on Nov 29.
+- **Week 4 TikTok views (Sharon, Dec 21):** Mon forbidden ranked 179 · Tue dictionary vol. 2 349 ·
+  Wed midday "Make me" 141 · Wed red flags part two 347 · Thu Credence (one book, question-led) 397 ·
+  Fri Christmas grandma 440 (best) · Sat Ruby M. Darling 336 · Sun naughty list 348. Evening average
+  ~342, no evening post under 170: a steadier floor than week 3, but no breakout. Seasonal reader-life
+  scene won; question-led single-book beat every earlier title-led book post; sequels lost ground to
+  their originals (red flags 819 -> 347, dictionary 487 -> 349); midday flopped again.
+- **Double-post fix (Dec 21):** each evening two queued runs both posted (Facebook twice for w4-4..w4-7,
+  Instagram twice for w4-4) because GitHub checks out the commit that *triggered* a run, so the second
+  run held an old queue.json. Now: checkout uses `ref: main`; post.py reloads the newest queue from
+  GitHub after waiting and re-checks GitHub before every single post; Facebook also checks the Page's
+  latest posts for the same caption (Instagram already did). Tested with a manual run Dec 21.
