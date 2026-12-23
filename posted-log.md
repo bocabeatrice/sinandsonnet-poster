@@ -70,3 +70,5 @@
 | 2026-12-20 07:11 PM | w4-7 | feed | facebook | https://www.facebook.com/1469142469611452_122117150565557949 |
 | 2026-12-21 07:10 PM | w5-1 | feed | instagram | https://www.instagram.com/p/DhOu-FvFr1X/ |
 | 2026-12-21 07:10 PM | w5-1 | feed | facebook | https://www.facebook.com/1469142469611452_122117497359557949 |
+| 2026-12-22 07:10 PM | w5-2 | feed | instagram | https://www.instagram.com/p/DhRT1y-mdhf/ |
+| 2026-12-22 07:10 PM | w5-2 | feed | facebook | https://www.facebook.com/1469142469611452_122117817549557949 |
