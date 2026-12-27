@@ -58,7 +58,7 @@ P['2a'] = ('bur', FEED,
   carousel alternate the other two colors. Keep the "Last cover" line below
   updated every week.
   **★ Sharon, Dec 13: ONE post a day, evening only, no midday, no stories. The cover changes every day bur -> ivory -> ink -> bur.**
-  **Last cover used: ivory (w4-7, Sun Dec 20). Week 5 (mock-ups built Dec 20, `weeks/week5.py`, not yet approved/queued) runs ink, bur, ivory, ink, bur, ivory, ink (w5-7, Sun Dec 27), so week 6 Monday starts on bur.**
+  **Last cover used: ink (w5-7, Sun Dec 27). Week 6 (mock-ups built Dec 27, `weeks/week6.py`, not yet approved/queued) runs bur, ivory, ink, bur, ivory, ink, bur (w6-7, Sun Jan 3), so week 7 Monday starts on ivory.**
 - **size** — `FEED` (1080×1350, grid and carousels) or `STORY` (1080×1920,
   stories and reels).
 - **opts** — `{'sym': 170}` puts the ribbon-S mark at the top (170 for feed,
@@ -182,3 +182,5 @@ rather than quietly changing the look.
   run held an old queue.json. Now: checkout uses `ref: main`; post.py reloads the newest queue from
   GitHub after waiting and re-checks GitHub before every single post; Facebook also checks the Page's
   latest posts for the same caption (Instagram already did). Tested with a manual run Dec 21.
+- **Week 5 delivery (checked Dec 27):** w5-1 to w5-6 each posted once to Instagram and Facebook at 7:10pm ET, no doubles, no misses: the Dec 21 double-post fix and hourly robot worked. w5-7 was due 7:10pm tonight. Week 5 TikTok numbers requested from Sharon Dec 27.
+- **Week 6 (Dec 28 - Jan 3), mock-ups built Dec 27, awaiting approval:** `weeks/week6.py`. Isekai POV, dictionary vol. 4, pick one, NYE first-book-of-2027 (Legacy of Gods r6), resolutions, hockey MM (Him r5), texts from the hero. Payoffs: Strict rules, loose morals · Don't ask nicely · Green light only · Lick, sip, regret. · Undress to impress · Slippery when wet. · Kneel for me.
