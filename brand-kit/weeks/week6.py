@@ -16,6 +16,11 @@ OUT = 'out/week6'
 LAST_COVER = 'ink'          # w5-7
 N_POSTS = 7
 COVERS = cover_palettes(LAST_COVER, N_POSTS)
+# Approved late (Dec 29, after Mon/Tue windows passed): posting order is w6-3 (Dec 30) ... w6-7 (Jan 3), then w6-1 (Jan 4), w6-2 (Jan 5).
+# Covers follow the daily cycle from ink (w5-7): bur, ivory, ink, bur, ivory, ink, bur in posting order.
+_c = dict(zip([3, 4, 5, 6, 7, 1, 2], cover_palettes(LAST_COVER, N_POSTS)))
+COVERS = [_c[n] for n in range(1, N_POSTS + 1)]
+POST_ORDER = [3, 4, 5, 6, 7, 1, 2]
 P = {}
 
 
@@ -125,9 +130,10 @@ for k in P:
 
 if __name__ == '__main__':
     print('cover sequence:', COVERS)
-    for a, b in zip(COVERS, COVERS[1:]):
+    order = [COVERS[n - 1] for n in POST_ORDER]
+    for a, b in zip(order, order[1:]):
         assert a != b
-    assert COVERS[0] != LAST_COVER
+    assert order[0] != LAST_COVER
     for n, keys in POSTS.items():
         assert P[keys[0]][0] == COVERS[int(n) - 1]
     build(P, outdir=OUT)
